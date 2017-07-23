@@ -32,7 +32,7 @@ This shortcut comes with two limitations.
 
 ### Why is the bundle JSON and not transit?
 
-- A flat JSON structure which mimics a directory of files is simple, requires a minimum of parsing, and is easy to inspect in a browser's web console. Analysis caches themselves are transit-encoded.
+A flat JSON structure which mimics a directory of files is simple, requires a minimum of parsing, and is easy to inspect in a browser's web console. Analysis caches themselves are transit-encoded.
 
 ----
 
