@@ -1,4 +1,4 @@
-## Decisions and Reasons
+## Questions & Answers
 
 List of decisions made & reasons why, in cljs-live. Because sometimes we forget why we got where we are.
 
