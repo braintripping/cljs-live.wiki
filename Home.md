@@ -6,7 +6,9 @@ List of decisions made & reasons why, in cljs-live. Because sometimes we forget 
 
 ### What is the purpose of this project?
 
-CLJS-Live exists to make it easier/faster to load external libraries into a ClojureScript self-hosted compiler environment.
+ClojureScript can now be used to create fully 'live' programming environments in a web browser, which is great! But a tough challenge remains: loading of external libraries into the environment. (And what fun is programming if you can't make use of all the great libraries other people have already written?)
+
+**cljs-live** exists to make it easier & faster to use external libraries with the ClojureScript self-hosted compiler.
 
 ----
 
