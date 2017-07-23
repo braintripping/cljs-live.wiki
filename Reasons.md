@@ -27,12 +27,18 @@ Instead of one long noticeable delay, we can deserialize and load dependencies o
 
 This is why every bundle is broken into small pieces, and contains metadata about what namespaces it has provided.
 
+----
+
 Why is the bundle JSON and not transit?
 
 - A flat JSON structure which mimics a directory of files is simple, requires a minimum of parsing, and is easy to inspect in a browser's web console. Analysis caches themselves are transit-encoded.
 
+----
+
 Why do you include the "provides" key in the bundle?
 
 The "provides" key lists the _transitive_ dependencies of the bundle's :provided namespaces. We need this to avoid loading source code for the same dependency more than once. This allows us to create multiple independent yet overlapping bundles for the same app, so users could choose to load many different libraries without worry that these libraries will interfere with each other.
+
+----
 
 
