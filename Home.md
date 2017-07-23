@@ -22,11 +22,11 @@ This shortcut comes with two limitations.
 
 1. Startup time. Analysis caches can be very large, and take hundreds of milliseconds to decode in a browser, during which the page is unresponsive. Because self-host builds can't use advanced compilation, they are usually very large to begin with -- so these extra delays really add up. 
 
-Instead of one long noticeable delay, we can deserialize and load dependencies on-demand as the user evaluates code which requires them, leading to shorter delays which occur precisely after the user has issued a command. 
+    Instead of one long noticeable delay, we can deserialize and load dependencies on-demand as the user evaluates code which requires them, leading to shorter delays which occur precisely after the user has issued a command. 
 
 2. Extensibility. We can include analysis caches and source files that were not part of an original build, allowing users to try out new libraries, other than what was initially compiled with the app. Because Google Closure does not maintain dependency information or tracking for 'compiled' builds, we have to do this manually, otherwise namespaces will be 'accidentally' loaded more than once, causing bugs.
 
-This is why every bundle is broken into small pieces, and contains metadata about what namespaces it has provided.
+    This is why every bundle is broken into small pieces, and contains metadata about what namespaces it has provided.
 
 ----
 
