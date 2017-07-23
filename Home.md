@@ -4,7 +4,13 @@ List of decisions made & reasons why, in cljs-live. Because sometimes we forget 
 
 ----
 
-### What are the priorities of this project?
+### What is the purpose of this project?
+
+CLJS-Live exists to make it easier/faster to load external libraries into a ClojureScript self-hosted compiler environment.
+
+----
+
+### What are the main priorities?
 
 1. Extensibility: a way to load many different libraries into the same self-hosted ClojureScript dev environment on-demand, without having to rebuild the whole project.
 
