@@ -14,7 +14,7 @@ So before we can use the self-hosted compiler with existing dependencies, we fir
 
 ----
 
-Why load files individually, rather than encoding/decoding the entire cache?
+### Why load files individually, rather than encoding/decoding the entire cache?
 
 A shortcut you can use for simple uses of the self-hosted compiler is to create a ClojureScript build that contains everything you want available for use, save a transit-encoded snapshot of the compiler state for that project during/after the build process, and then load up that saved cache into the compiler state.
 
@@ -30,13 +30,13 @@ This is why every bundle is broken into small pieces, and contains metadata abou
 
 ----
 
-Why is the bundle JSON and not transit?
+### Why is the bundle JSON and not transit?
 
 - A flat JSON structure which mimics a directory of files is simple, requires a minimum of parsing, and is easy to inspect in a browser's web console. Analysis caches themselves are transit-encoded.
 
 ----
 
-Why do you include the "provides" key in the bundle?
+### Why do you include the "provides" key in the bundle?
 
 The "provides" key lists the _transitive_ dependencies of the bundle's :provided namespaces. We need this to avoid loading source code for the same dependency more than once. This allows us to create multiple independent yet overlapping bundles for the same app, so users could choose to load many different libraries without worry that these libraries will interfere with each other.
 
