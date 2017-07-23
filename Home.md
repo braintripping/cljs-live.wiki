@@ -6,9 +6,9 @@ List of decisions made & reasons why, in cljs-live. Because sometimes we forget 
 
 ### What are the priorities of this project?
 
-1. Extensibility: a way to load many different libraries at will into the same self-hosted dev environment.
+1. Extensibility: a way to load many different libraries into the same self-hosted ClojureScript dev environment on-demand, without having to rebuild the whole project.
 
-2. Speed: self-host projects are already very large, we should do what we can (eg. precompilation, lazy loading) to keep things snappy.
+2. Speed: self-host projects are already very large, we should do what we can to keep things snappy (eg. precompilation, lazy loading).
 
 ----
 
