@@ -12,7 +12,7 @@ List of decisions made & reasons why, in cljs-live. Because sometimes we forget 
 
 ----
 
-### What is the 'compiler'?
+### What is the ClojureScript 'compiler'?
 
 It's the thing that turns your beautiful ClojureScript code into raw JavaScript code that can run in a browser (or on node.js, etc.).
 
