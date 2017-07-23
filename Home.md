@@ -12,6 +12,12 @@ List of decisions made & reasons why, in cljs-live. Because sometimes we forget 
 
 ----
 
+### What is the 'compiler'?
+
+It's the thing that turns your beautiful ClojureScript code into raw JavaScript code that can run in a browser (or on node.js, etc.).
+
+----
+
 ### What is an analysis cache?
 
 When Clojure begins compiling a source file to javascript, it begins by 'analyzing' the source, taking note of the name of the namespace, the names of `defs` and `macros` in the namespace, what other namespaces are required or imported, and so on. This info is stored in an ordinary Clojure map in the 'compiler state', under the `:cljs.analyzer/namespaces` key. Clojure needs to use this namespace info to make sense of new code, eg. when you `eval` something at the repl which references a previously defined var.
